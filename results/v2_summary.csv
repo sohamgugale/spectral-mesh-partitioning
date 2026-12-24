@@ -1,0 +1,5 @@
+method,matched_cases,lower_cut_cases,tied_cut_cases,higher_cut_cases,median_cut_reduction_pct,max_observed_imbalance_pct,fragmented_cases
+Coordinate,29,0,29,0,0.0,0.3123605533243978,2
+PCA,29,22,3,4,21.254355400696866,0.3123605533243978,6
+Spectral,29,23,2,4,23.044925124792016,0.3123605533243978,0
+METIS,29,23,3,3,27.758420441347276,2.957486136783727,0

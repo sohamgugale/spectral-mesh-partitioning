@@ -1,0 +1,5 @@
+geometry,method,elements,edge_cut,interface_nodes,imbalance_pct,imbalance_above_integer_optimum_pct,min_size,max_size,fragmented_parts,max_components,total_components
+Rectangle,Coordinate,486,13,14,0.0,0.0,243,243,0,1,2
+Rectangle,Spectral,486,13,14,0.0,0.0,243,243,0,1,2
+Plate with Hole,Coordinate,425,7,9,0.23529411764706687,0.0,212,213,0,1,2
+Plate with Hole,Spectral,425,6,8,0.23529411764706687,0.0,212,213,0,1,2

@@ -1,0 +1,5 @@
+geometry,rounding,edge_cut,interface_nodes,imbalance_pct,imbalance_above_integer_optimum_pct,min_size,max_size,fragmented_parts,max_components,total_components
+Rectangle,Median,13,14,0.0,0.0,243,243,0,1,2
+Rectangle,Sign,12,13,2.0576131687242816,2.0576131687242816,238,248,0,1,2
+Plate with Hole,Median,6,8,0.23529411764706687,0.0,212,213,0,1,2
+Plate with Hole,Sign,6,8,1.6470588235294015,1.4084507042253502,209,216,0,1,2

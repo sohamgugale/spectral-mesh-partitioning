@@ -1,0 +1,29 @@
+geometry,angle,method,edge_cut,interface_nodes,imbalance_pct,imbalance_above_integer_optimum_pct,min_size,max_size,fragmented_parts,max_components,total_components
+Rectangle,0,Coordinate,13,14,0.0,0.0,243,243,0,1,2
+Rectangle,0,Spectral,13,14,0.0,0.0,243,243,0,1,2
+Rectangle,15,Coordinate,15,16,0.0,0.0,243,243,0,1,2
+Rectangle,15,Spectral,13,14,0.0,0.0,243,243,0,1,2
+Rectangle,30,Coordinate,12,13,0.0,0.0,243,243,0,1,2
+Rectangle,30,Spectral,13,14,0.0,0.0,243,243,0,1,2
+Rectangle,45,Coordinate,19,20,0.0,0.0,243,243,0,1,2
+Rectangle,45,Spectral,13,14,0.0,0.0,243,243,0,1,2
+Rectangle,60,Coordinate,24,25,0.0,0.0,243,243,0,1,2
+Rectangle,60,Spectral,13,14,0.0,0.0,243,243,0,1,2
+Rectangle,75,Coordinate,26,27,0.0,0.0,243,243,0,1,2
+Rectangle,75,Spectral,13,14,0.0,0.0,243,243,0,1,2
+Rectangle,90,Coordinate,21,22,0.0,0.0,243,243,0,1,2
+Rectangle,90,Spectral,13,14,0.0,0.0,243,243,0,1,2
+Plate with Hole,0,Coordinate,7,9,0.23529411764706687,0.0,212,213,0,1,2
+Plate with Hole,0,Spectral,6,8,0.23529411764706687,0.0,212,213,0,1,2
+Plate with Hole,15,Coordinate,6,8,0.23529411764706687,0.0,212,213,0,1,2
+Plate with Hole,15,Spectral,6,8,0.23529411764706687,0.0,212,213,0,1,2
+Plate with Hole,30,Coordinate,8,10,0.23529411764706687,0.0,212,213,0,1,2
+Plate with Hole,30,Spectral,6,8,0.23529411764706687,0.0,212,213,0,1,2
+Plate with Hole,45,Coordinate,10,12,0.23529411764706687,0.0,212,213,0,1,2
+Plate with Hole,45,Spectral,6,8,0.23529411764706687,0.0,212,213,0,1,2
+Plate with Hole,60,Coordinate,15,17,0.23529411764706687,0.0,212,213,0,1,2
+Plate with Hole,60,Spectral,6,8,0.23529411764706687,0.0,212,213,0,1,2
+Plate with Hole,75,Coordinate,21,23,0.23529411764706687,0.0,212,213,0,1,2
+Plate with Hole,75,Spectral,6,8,0.23529411764706687,0.0,212,213,0,1,2
+Plate with Hole,90,Coordinate,18,20,0.23529411764706687,0.0,212,213,0,1,2
+Plate with Hole,90,Spectral,6,8,0.23529411764706687,0.0,212,213,0,1,2

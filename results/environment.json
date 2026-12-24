@@ -1,0 +1,16 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "logical_cpus": 9,
+  "processor": "",
+  "blas_threads": 1,
+  "seed": 42,
+  "full_benchmark": true,
+  "gmsh": "5.0.0",
+  "pymetis": "2025.2.2",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "matplotlib": "3.10.8",
+  "threadpoolctl": "3.6.0"
+}
